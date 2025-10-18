@@ -1,0 +1,44 @@
+# Task List: Shelf Scanner Implementation
+
+Generated from: `tasks/0001-prd-shelf-scanner.md`
+
+## Relevant Files
+
+- `package.json` - Add dependencies for AI SDK
+- `.env.local` - Store API keys for Z.AI GLM 4.6
+- `lib/types/product.ts` - TypeScript interfaces for product detection and API responses
+- `lib/constants/nutriscore.ts` - Nutri-Score color mappings
+- `app/page.tsx` - Main application page with upload, display, and export
+- `app/api/analyze/route.ts` - API endpoint for AI-powered product detection and image annotation
+
+## Tasks
+
+- [ ] 1.0 Set up project dependencies and configuration
+
+  - [ ] 1.1 Install Vercel AI SDK and configure Z.AI GLM 4.6 provider
+  - [ ] 1.2 Create `.env.local` file with Z.AI API key
+  - [ ] 1.3 Set up TypeScript type definitions in `lib/types/product.ts` for product detection
+  - [ ] 1.4 Create `lib/constants/nutriscore.ts` with Nutri-Score color mappings (A-E grades)
+
+- [ ] 2.0 Build simple image upload interface
+
+  - [ ] 2.1 Create basic file input in `app/page.tsx` for image upload
+  - [ ] 2.2 Add basic file type validation (JPEG/PNG only)
+  - [ ] 2.3 Display uploaded image preview
+  - [ ] 2.4 Add loading state during analysis
+
+- [ ] 3.0 Build product detection and annotation API endpoint
+
+  - [ ] 3.1 Create `app/api/analyze/route.ts` with POST handler accepting image data
+  - [ ] 3.2 Integrate Vercel AI SDK to call Z.AI GLM 4.6 with vision capabilities
+  - [ ] 3.3 Design prompt to detect products and return JSON with product names and bounding boxes
+  - [ ] 3.4 Query OpenFoodFacts API for each detected product to get Nutri-Score
+  - [ ] 3.5 Use canvas (server-side with node-canvas or client-side) to draw colored badges on image
+  - [ ] 3.6 Return annotated image as base64 or blob URL
+  - [ ] 3.7 Add basic error handling for API failures
+
+- [ ] 4.0 Display and export annotated image
+
+  - [ ] 4.1 Display the returned annotated image in `app/page.tsx`
+  - [ ] 4.2 Add simple download button to save the annotated image
+  - [ ] 4.3 Add basic instructions and error messages
