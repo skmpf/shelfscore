@@ -27,18 +27,18 @@ Generated from: `tasks/0001-prd-shelf-scanner.md`
   - [x] 2.3 Display uploaded image preview
   - [x] 2.4 Add loading state during analysis
 
-- [ ] 3.0 Build product detection and annotation API endpoint
+- [x] 3.0 Build product detection and annotation API endpoint
 
-  - [ ] 3.1 Create `app/api/analyze/route.ts` with POST handler accepting image data
-  - [ ] 3.2 Integrate Vercel AI SDK to call Z.AI GLM 4.6 with vision capabilities
-  - [ ] 3.3 Design prompt to detect products and return JSON with product names and bounding boxes
-  - [ ] 3.4 Query OpenFoodFacts API for each detected product to get Nutri-Score
-  - [ ] 3.5 Use canvas (server-side with node-canvas or client-side) to draw colored badges on image
-  - [ ] 3.6 Return annotated image as base64 or blob URL
-  - [ ] 3.7 Add basic error handling for API failures
+  - [x] 3.1 Create `app/api/analyze/route.ts` with POST handler accepting image data
+  - [x] 3.2 Integrate Vercel AI SDK to call Z.AI GLM 4.6 with vision capabilities
+  - [x] 3.3 Design prompt to detect products and return JSON with product names and bounding boxes
+  - [x] 3.4 Query OpenFoodFacts API for each detected product to get Nutri-Score
+  - [x] 3.5 Use canvas (server-side with node-canvas or client-side) to draw colored badges on image
+  - [x] 3.6 Return annotated image as base64 or blob URL
+  - [x] 3.7 Add basic error handling for API failures
 
-- [ ] 4.0 Display and export annotated image
+- [x] 4.0 Display and export annotated image
 
-  - [ ] 4.1 Display the returned annotated image in `app/page.tsx`
+  - [x] 4.1 Display the returned annotated image in `app/page.tsx`
   - [ ] 4.2 Add simple download button to save the annotated image
   - [ ] 4.3 Add basic instructions and error messages
