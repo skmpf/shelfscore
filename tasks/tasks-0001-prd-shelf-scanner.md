@@ -15,10 +15,10 @@ Generated from: `tasks/0001-prd-shelf-scanner.md`
 
 - [ ] 1.0 Set up project dependencies and configuration
 
-  - [ ] 1.1 Install Vercel AI SDK and configure Z.AI GLM 4.6 provider
-  - [ ] 1.2 Create `.env.local` file with Z.AI API key
-  - [ ] 1.3 Set up TypeScript type definitions in `lib/types/product.ts` for product detection
-  - [ ] 1.4 Create `lib/constants/nutriscore.ts` with Nutri-Score color mappings (A-E grades)
+  - [x] 1.1 Install Vercel AI SDK and configure Z.AI GLM 4.6 provider
+  - [x] 1.2 Create `.env.local` file with Z.AI API key
+  - [x] 1.3 Set up TypeScript type definitions in `lib/types/product.ts` for product detection
+  - [x] 1.4 Create `lib/constants/nutriscore.ts` with Nutri-Score color mappings (A-E grades)
 
 - [ ] 2.0 Build simple image upload interface
 

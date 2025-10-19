@@ -8,23 +8,25 @@ ShelfScore is a Next.js 15 application using React 19, TypeScript, and Tailwind 
 
 ## Development Commands
 
+**IMPORTANT: This project uses `pnpm` as the package manager. Always use `pnpm` instead of `npm`.**
+
 ### Running the Development Server
 ```bash
-npm run dev
+pnpm dev
 ```
 Starts the Next.js development server with Turbopack enabled on http://localhost:3000
 
 ### Building for Production
 ```bash
-npm run build
+pnpm build
 ```
 Creates an optimized production build using Turbopack
 
 ### Starting Production Server
 ```bash
-npm start
+pnpm start
 ```
-Runs the production build (must run `npm run build` first)
+Runs the production build (must run `pnpm build` first)
 
 ## Architecture
 
@@ -57,5 +59,6 @@ tsconfig.json     # TypeScript configuration
 ## Key Technical Details
 
 - All builds and dev commands use `--turbopack` flag for faster compilation
-- Package manager: pnpm (note: pnpm-lock.yaml is present)
+- **Package manager: pnpm** (always use `pnpm` instead of `npm`)
 - Font loading is optimized using next/font with CSS variables (--font-geist-sans, --font-geist-mono)
+- **For library/dependency installation, configuration, and implementation:** Always use the context7 MCP server to get up-to-date documentation before implementing
