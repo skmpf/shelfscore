@@ -13,19 +13,19 @@ Generated from: `tasks/0001-prd-shelf-scanner.md`
 
 ## Tasks
 
-- [ ] 1.0 Set up project dependencies and configuration
+- [x] 1.0 Set up project dependencies and configuration
 
   - [x] 1.1 Install Vercel AI SDK and configure Z.AI GLM 4.6 provider
   - [x] 1.2 Create `.env.local` file with Z.AI API key
   - [x] 1.3 Set up TypeScript type definitions in `lib/types/product.ts` for product detection
   - [x] 1.4 Create `lib/constants/nutriscore.ts` with Nutri-Score color mappings (A-E grades)
 
-- [ ] 2.0 Build simple image upload interface
+- [x] 2.0 Build simple image upload interface
 
-  - [ ] 2.1 Create basic file input in `app/page.tsx` for image upload
-  - [ ] 2.2 Add basic file type validation (JPEG/PNG only)
-  - [ ] 2.3 Display uploaded image preview
-  - [ ] 2.4 Add loading state during analysis
+  - [x] 2.1 Create basic file input in `app/page.tsx` for image upload
+  - [x] 2.2 Add basic file type validation (JPEG/PNG only)
+  - [x] 2.3 Display uploaded image preview
+  - [x] 2.4 Add loading state during analysis
 
 - [ ] 3.0 Build product detection and annotation API endpoint
 
